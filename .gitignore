@@ -1,0 +1,4 @@
+build/
+__pycache__/
+*.pyc
+emuladores/tk2000-fork/
