@@ -47,3 +47,7 @@ make regen     # regenera as desmontagens a partir das ROMs + tools/specs
 * Cobertura da desmontagem: ≈80 % de código. Comentários detalhados só nas diferenças e nas rotinas específicas; o interpretador herdado do Applesoft tem nomes, não comentários linha a linha.
 * Pontos "a confirmar" estão marcados nos documentos (por exemplo, o vetor de `DSK`, o comando `LM` e o mapeamento dos blocos 5–8 da expansão de 128 KB).
 * Veja `NOTICE.md` sobre direitos autorais das ROMs, manuais e esquemas.
+
+## Licença
+
+Conteúdo original sob **CC BY‑NC 4.0**: uso livre, inclusive em outros projetos, **desde que citada a origem (Tabajara Labs)** e **sem fins comerciais**. Detalhes em [`LICENCA.md`](LICENCA.md); texto legal em `LICENSE`. Material de terceiros mantém as licenças originais.
